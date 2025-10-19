@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="view.CurrencyView"
+            prefWidth="400" prefHeight="250"
+            style="-fx-background-color: #E6F0FF;">
+
+    <VBox spacing="15" alignment="CENTER" layoutX="60" layoutY="30">
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <Label text="Amount:"/>
+            <TextField fx:id="amountField" prefWidth="150"/>
+        </HBox>
+
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <Label text="From:"/>
+            <ComboBox fx:id="fromCombo" prefWidth="150"/>
+        </HBox>
+
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <Label text="To:"/>
+            <ComboBox fx:id="toCombo" prefWidth="150"/>
+        </HBox>
+
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <Button fx:id="convertButton" text="Convert"
+                    style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-weight: bold;"/>
+            <Label fx:id="resultLabel" text="Result:"/>
+        </HBox>
+    </VBox>
+</AnchorPane>
